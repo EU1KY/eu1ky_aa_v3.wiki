@@ -100,10 +100,10 @@ Industrially manufactured RF frontend PCB can be ordered from R3KBL (yuraws@gmai
 
 # Cloning the source code
 
-You'll need to install Mercurial SCM to download and pull changes to the source code.
+You'll need to install GIT to download and pull changes to the source code.
 
 ```
-$ hg clone https://bitbucket.org/kuchura/eu1ky_aa_v3
+$ git clone https://github.com/EU1KY/eu1ky_aa_v3
 ```
 
 # Build environment
