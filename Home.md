@@ -110,7 +110,7 @@ $ git clone https://github.com/EU1KY/eu1ky_aa_v3
 
 *If you don't want to build the firmware from sources, just take the prebuilt binary in the Downloads section of this page.*
 
-The project binaries can be built in Windows with [EmBitz IDE](http://www.emblocks.org/web/downloads-main), there is project F7Discovery.ebp file that should be opened with the IDE. The IDE is free, and allows in-circuit debugging via the ST-Link debug interface that is present on the devboard.
+The project binaries can be built in Windows with [EmBitz IDE](http://www.emblocks.org/web/downloads-main), there is project F7Discovery.ebp file that should be opened with the IDE. The IDE is free, and allows in-circuit debugging via the ST-Link debug interface that is present on the devboard. Choose Release build target for optimized firmware, or Debug target if you want to debug the code.
 
 Built binary file can be downloaded to the board with STM32 ST-Link utility (available from ST Microelectronics site) with MiniUSB cable (it is not supplied with the board, find it yourself).
 
@@ -156,6 +156,7 @@ After this procedure the device is ready for use.
 * [Elekitsorparts](https://www.elekitsorparts.com/product/fa-450-antenna-analyzer-eu1ky/) store
 * DH1AKF [firmware mod](http://www.wkiefer.de/x28/EU1KY_AA.htm)
 * Analyzer [plastic case](https://www.thingiverse.com/thing:2891749) model for 3D printer by Martin DL8CQ
+* Discussion group at the [groups.io](https://groups.io/g/Analyzer-EU1KY)
 
 # License
 
