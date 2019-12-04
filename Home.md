@@ -73,6 +73,8 @@ Two mixers (cheap and widely available 612 type) convert the I and V signals to 
 
 OUT_VI is connected to the **left channel** of linear audio input (blue 3.5 mm connector), OUT_VV to the **right channel** (at the same blue connector) of the Discovery board. The rest is handled mathematically by the firmware.
 
+*Open the schematic in a new window to see it full size*
+
 ![RF_FE_V3.png](https://user-images.githubusercontent.com/1841648/70179561-4e9b0b00-16ef-11ea-9c9d-ef92b47f956b.png)
 
 Parts:
