@@ -9,7 +9,8 @@ Changing some of these parameters is available from the Configuration menu right
 
 It is guaranteed that newer parameters will be added at the end of the file, so that the offsets for configuration parameters remains the same. Obsolete parameters will not be deteted.
 
-|= Byte offset |= Name  |= Size in bytes |= Description |= Type |= Default value |
+| Byte offset | Name  | Size in bytes | Description | Type | Default value |
+| ----------- | ----- | ------------- | ----------- | ---- | ------------- |
 | 00h | CFG_PARAM_VERSION | 4 | 4-character string representation of FW version | char[4] | |
 | 04h | CFG_PARAM_PAN_F1  | 4 | Panoramic window initial frequency, kHz | uint32_t | 14000 |
 | 08h | CFG_PARAM_PAN_SPAN | 4 | Span for panoramic window (0..9) | uint32_t | 2 |
