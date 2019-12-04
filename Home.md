@@ -127,7 +127,7 @@ The magnitude of the measured signals in DSP window should be around 1200-1600 (
 
 *It may happen that you don't see the signals in neither of the windows. The most probable reason is that there are lots of Si5351a chips with the bus address which differs from the default address published in specs (C0h). Try choosing other known addresses in Configuration menu (C4h, CEh), or select "Autodetect". If autodetection succeeds, green message will appear and the correct address will be stored. If it fails and red message appears, Si5351a has not been detected, it's up to you to find out why.*
 
-![dsp.jpg](https://bitbucket.org/repo/MKKK5g/images/782504337-dsp.jpg)
+![dsp](https://user-images.githubusercontent.com/1841648/70179933-06301d00-16f0-11ea-8c67-3d4a7de03a81.jpg)
 
 Return to main menu by tapping the lower left corner of the screen (*this is the common way to exit to main menu from any window*).
 
@@ -137,9 +137,7 @@ In the "Generator" window, set the frequency of your crystal connected to Si5351
 
 Ensure that the jumper on the board is set in JP2, and removed from JP1. Now run "HW calibration". The device will scan the magnitude and phase difference coefficients in the entire of its band. AFter it finishes, return to main menu. Get in the Generator window and ensure that it shows now 0.0 dB magnitude and 0.0 degrees phase differences between the channels in the entire frequency range. Now remove the jumper from JP2 ("HWCal") position and set it to JP1 ("Work").
 
-After this select active OSL calibration file in the configuration window and run OSL calibration procedure. I will not describe it here, see the [Principle of operation in Version 2](https://bitbucket.org/kuchura/antennaanalyzer/wiki/Principle_of_operation).
-
-After this procedure the device is ready for use.
+After this select active OSL calibration file in the configuration window and run OSL calibration procedure. After this procedure the device is ready for use.
 
 *Do not forget to save changes in configuration and results of OSL calibration!*
 
@@ -163,6 +161,6 @@ The entire project, as a whole, is in public domain, and even more, under the te
 
 *Note that some parts of the source code are under other freeware license terms, see inside the files for information.*
 
-![logo-220x1601.png](https://bitbucket.org/repo/Gr5LoK/images/1960759422-logo-220x1601.png)
+![logo-220x1601](https://user-images.githubusercontent.com/1841648/70179988-25c74580-16f0-11ea-86c0-4c95b90354af.png)
 
 ![FlagCounter](http://s06.flagcounter.com/count2/Ll0/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_20/viewers_0/labels_0/pageviews_0/flags_0/percent_0/)
