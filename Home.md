@@ -10,7 +10,7 @@ New! A variety of kits and fully assembled units are available from [Elekitsorpa
 
 The device is actually a 1-port VNA, it allows measuring the parameters of any passive load connected to it in the range of 500 kHz ... 150 MHz (and even up to 450 MHz, depending on your hardware, see below), and displaying the results in graphic form. Additionally, it functions as TDR (Time Domain Reflectometer).
 
-Open-Short-Load calibration is supported to compensate transmission line influence on measured parameters. See [Version 2 pages](https://bitbucket.org/kuchura/antennaanalyzer) to learn more.
+Open-Short-Load calibration is supported to compensate transmission line influence on measured parameters.
 
 All the settings, as well as calibration files, screenshots and Touchstone S1P files, are stored on SD card which can be accessed via the on-board USB HS port (it works as card reader).
 
@@ -28,9 +28,7 @@ but the manufacturer limits it in the spec, as you can see. There must be a reas
 
 # Some screenshots and photos
 
-Moved to separate page: **see the [[Gallery]]**
-
-![00000022.png](https://bitbucket.org/repo/MKKK5g/images/427009181-00000022.png)
+![screenshot.png](https://user-images.githubusercontent.com/1841648/70177773-10e8b300-16ec-11ea-900d-cf6112c7b02d.png)
 
 # Hardware
 
