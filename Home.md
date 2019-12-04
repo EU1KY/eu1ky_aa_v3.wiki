@@ -52,27 +52,28 @@ You'll need also a Micro-SD card (4 GB is more than enough) where the board will
 
 ** Development board should be modified a little to control the RF frontend via I2C: solder bridges SB5 and SB3 should be removed. Solder bridges SB1 and SB4 should be soldered in instead. All these bridges are near the Arduino Uno shield connector CN5 at the corner of the board, near the SD card slot, they are clearly marked. See the picture below. **
 
-![jumpers.png](https://bitbucket.org/repo/MKKK5g/images/3735589848-jumpers.png)
+![jumpers.png](https://user-images.githubusercontent.com/1841648/70178057-979d9000-16ec-11ea-8d88-943fa12fdd2a.png)
 
 # RF frontend schematic
 
 Yes, it is very simple and contains no parts that are difficult to find. Though it works significantly better than the RF frontend of Version 2.
 
-> Please read the ["Principle of operation" article](https://bitbucket.org/kuchura/antennaanalyzer/wiki/Principle_of_operation) for version 2 of the device to understand how it works. Only the differences are described below.
-
 The frequency synthesizer is built on a well proven Si5351a chip, like in version 2 of the device.
 
 There are two channels in the device: Voltage channel (V) and current channel (I). The device actually measures magnitude and phase difference between these channels to calculate impedance of the load connected to the input.
 
-There is a noticeable novelty in the measurement bridge schematic. It avoids mixer imbalance influence on magnitude measurements, i.e. the mixer no longer "hangs" with high level RF signal applied to both inputs. No matter what you do, the actual in-phase signal suppression is 25-30 dB in this case, this significantly limits the device precision. This new design introduces low Ohm measurement resistors connected to the ground. The inputs of the mixers are not exposed to high level in-phase signal when the load impedance is high in this case. The RF choke at input has a very high impedance and does not shunt low-Ohm resistor to significant extent. Any phase and magnitude change it brings is easily compensated by calibration. I did not see this idea used before in similar devices.
+There is a noticeable novelty in the measurement bridge schematic. It avoids mixer imbalance influence on magnitude measurements due to strong common mode signal, i.e. the mixer no longer "hangs" with high level RF signal applied to both inputs. No matter what you do, the actual in-phase signal suppression is 25-30 dB in this case, this significantly limits the device precision. This new design introduces low Ohm measurement resistors connected to the ground. The inputs of the mixers are not exposed to a strong in-phase signal when the load impedance is high in this case. The RF choke at input has a very high impedance and does not shunt low-Ohm resistor to noticeable extent. Any phase and magnitude change it brings is easily compensated by calibration. I did not see this idea used before in similar devices, though, later I've found it in the article by Joel Dunsmore: [Broadband_Coupler_Dunsmore.pdf](https://github.com/EU1KY/eu1ky_aa_v3/files/3923808/Broadband_Coupler_Dunsmore.pdf). Good ideas never come to one head. :)
 
 The RF choke is 3-4 turns of 4mm diameter 50-Ohm coax (I used RG-303) on a ferrite bead taken from the signal cable (D-SUB) of an old CRT monitor. The impedance of it is several orders higher than that of the current measurement resistor (5.1 Ohms used). But the length of the cable wound on the core, from the bridge to the grounding point, must not exceed 1/4 wavwlength for planned device's maximum operating frequency in order to avoid shunting the measurement resistor due to resonance. But this can aggravate performance on the lowest operational frequency if you plan to use device up to 450 MHz. It is up to you to find the best core to satisfy these requirements. Please note that the shield of the coax **must be grounded to PCB** right behind the choke, see the schematic. Also take into account that since the RF choke is included into the bridge, it should be properly mechanically fixed, otherwise the device calibration may be severely disturbed if the choke is moved, especially on VHF frequencies.
 
-Two mixers (cheap and widely available 612 type) convert the I and V signals to the intermediate frequency of 10031 Hz which is then passed to Low pass filters. *Note that these mixers don't divide the LO frequency by two like in version 2.*  *And the low-pass filters are now used instead of bandpass, this improves calibration stability in wide range of ambient temperatures because phase vs frequency dependence is much steeper in BPF than in LPF.*
+After many experiments I've found the RF choke design to be the optimal in the entire frequency range. It utilizes a tiny Amidon BN61-2402 binocular core, and the line wound on it is just a twisted pair made of dia. 0.2mm enameled wire, Z0 is about ~60 Ohm. The length of the line is short enough to avoid parasitic resonances, though the impedance in the entire frequency range is very satisfying. The line is wound three turns through one hole, and then it continues three turns in another one, see the picture.
+![balun](https://user-images.githubusercontent.com/1841648/70179158-9e2d0700-16ee-11ea-9a77-3909f94d55b0.jpg)
+
+Two mixers (cheap and widely available 612 type) convert the I and V signals to the intermediate frequency of 10031 Hz which is then passed to Low pass filters.
 
 OUT_VI is connected to the **left channel** of linear audio input (blue 3.5 mm connector), OUT_VV to the **right channel** (at the same blue connector) of the Discovery board. The rest is handled mathematically by the firmware.
 
-![RF_FE_V3.png](https://bitbucket.org/repo/MKKK5g/images/754926017-RF_FE_V3.png)
+![RF_FE_V3.png](https://user-images.githubusercontent.com/1841648/70179561-4e9b0b00-16ef-11ea-9c9d-ef92b47f956b.png)
 
 Parts:
 
@@ -83,7 +84,7 @@ Parts:
 * SA612 (can be replaced with SA602, NE612, NE602): in SO-8 package
 * MC4558: in SO-8 package. Can be replaced with any opamp in the same package with the same pin assignment, that works from 4.5V unipolar voltage, and with GBW product > 3 MHz.
 * Si5351a: 10-MSOP package
-* Crystal: any 27000 kHz fundamental frequency quartz
+* Crystal: any 27000 kHz fundamental frequency quartz (or 25000 kHz can be used as alternative, provided that it is properly chosen in device's configuration)
 
 
 # RF frontend PCB
@@ -94,7 +95,7 @@ The PCB is double-sided. The other side (not shown in the file) is not etched an
 
 Industrially manufactured RF frontend PCB can be ordered from R3KBL (yuraws@gmail.com)
 
-![pcb.jpg](https://bitbucket.org/repo/MKKK5g/images/3189897838-pcb.jpg)
+![pcb](https://user-images.githubusercontent.com/1841648/70179697-8c982f00-16ef-11ea-89ea-eacb8b3f1c53.jpg)
 
 # Cloning the source code
 
