@@ -2,10 +2,6 @@
 
 The EU1KY antenna analyzer V3 is an open source project to build your own, reasonably cheap but very functional antenna analyzer that is a handful tool for tuning coax-fed shortwave ham radio HF/VHF, and CB antennas. Big color TFT LCD, full control using capacitive touchscreen, many features outperform many expensive antenna analyzers present on the market. Moreover, you have fun building this tool on your own and save some money.
 
-# Kit
-
-New! A variety of kits and fully assembled units are available from [Elekitsorparts](https://www.elekitsorparts.com/product/fa-450-antenna-analyzer-eu1ky/) store.
-
 # Features
 
 The device is actually a 1-port VNA, it allows measuring the parameters of any passive load connected to it in the range of 500 kHz ... 150 MHz (and even up to 450 MHz, depending on your hardware, see below), and displaying the results in graphic form. Additionally, it functions as TDR (Time Domain Reflectometer).
@@ -151,8 +147,6 @@ After this select active OSL calibration file in the configuration window and ru
 * There is a [discussion forum](http://www.cqham.ru/forum/showthread.php?31323-%C0%ED%E0%EB%E8%E7%E0%F2%EE%F0-kuchura-%F1-%E3%F0%E0%F4%E8%EA%EE%E9-%ED%E0-STM32) for this project (in Russian)
 * There is a [discussion forum](http://www.sp-hm.pl/thread-2747.html) for this project (in Polish)
 * A good article to understand TDR feature of the analyzer: "Time Domain Analysis Using a Network Analyzer" (http://literature.cdn.keysight.com/litweb/pdf/5989-5723EN.pdf)
-* [Video](https://www.youtube.com/watch?v=TA3ptd5qR2c) of assembling and commisioning the FAA-450 analyzer from the kit by [Funtronics](https://www.elekitsorparts.com/) 
-* [Elekitsorparts](https://www.elekitsorparts.com/product/fa-450-antenna-analyzer-eu1ky/) store
 * DH1AKF [firmware mod](http://www.wkiefer.de/x28/EU1KY_AA.htm)
 * Analyzer [plastic case](https://www.thingiverse.com/thing:2891749) model for 3D printer by Martin DL8CQ
 * Discussion group at the [groups.io](https://groups.io/g/Analyzer-EU1KY)
