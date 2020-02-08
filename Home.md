@@ -1,3 +1,7 @@
+# New
+
+The code has been ported to [STM32H745I DISCOVERY](https://www.st.com/en/evaluation-tools/stm32h745i-disco.html) board, it can be used with the same RF frontend. See the README.md in the [separaterepo](https://github.com/EU1KY/eu1ky_aa_v3_h745) for details.
+
 # Introduction
 
 The EU1KY antenna analyzer V3 is an open source project to build your own, reasonably cheap but very functional antenna analyzer that is a handful tool for tuning coax-fed shortwave ham radio HF/VHF, and CB antennas. Big color TFT LCD, full control using capacitive touchscreen, many features outperform many expensive antenna analyzers present on the market. Moreover, you have fun building this tool on your own and save some money.
