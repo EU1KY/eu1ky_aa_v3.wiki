@@ -1,6 +1,6 @@
 # New
 
-The code has been ported to [STM32H745I DISCOVERY](https://www.st.com/en/evaluation-tools/stm32h745i-disco.html) board, it can be used with the same RF frontend. See the README.md in the [separaterepo](https://github.com/EU1KY/eu1ky_aa_v3_h745) for details.
+The code has been ported to [STM32H745I DISCOVERY](https://www.st.com/en/evaluation-tools/stm32h745i-disco.html) board, it can be used with the same RF frontend. See the README.md in the [separate repo](https://github.com/EU1KY/eu1ky_aa_v3_h745) for details.
 
 # Introduction
 
