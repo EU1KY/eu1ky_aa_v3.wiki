@@ -69,6 +69,8 @@ The RF choke is 3-4 turns of 4mm diameter 50-Ohm coax (I used RG-303) on a ferri
 After many experiments I've found the RF choke design to be the optimal in the entire frequency range. It utilizes a tiny Amidon BN61-2402 binocular core, and the line wound on it is just a twisted pair made of dia. 0.2mm enameled wire, Z0 is about ~60 Ohm. The length of the line is short enough to avoid parasitic resonances, though the impedance in the entire frequency range is very satisfying. The line is wound three turns through one hole, and then it continues three turns in another one, see the picture. The idea of it came from the [article.pdf](https://github.com/EU1KY/eu1ky_aa_v3/files/3923857/docslide.net_a-wideband-balun-for-hf-vhf-and-uhf-applications.pdf)
 ![balun](https://user-images.githubusercontent.com/1841648/70179158-9e2d0700-16ee-11ea-9a77-3909f94d55b0.jpg) found somewhere in Internet.
 
+Also, Mikko AB6RF had a time to build and measure properties of different types of chokes for the analyzer. His [article](https://groups.io/g/Analyzer-EU1KY/message/526) in the discussion group is really helpful.
+
 Two mixers (cheap and widely available 612 type) convert the I and V signals to the intermediate frequency of 10031 Hz which is then passed to Low pass filters.
 
 OUT_VI is connected to the **left channel** of linear audio input (blue 3.5 mm connector), OUT_VV to the **right channel** (at the same blue connector) of the Discovery board. The rest is handled mathematically by the firmware.
