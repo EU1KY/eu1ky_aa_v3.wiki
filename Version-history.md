@@ -1,4 +1,4 @@
-#2020-06-14 git revision (fd4fbcca):
+#2020-06-14 git revision (e27eb510):
 
     * Open line Z0 measurement added
 
