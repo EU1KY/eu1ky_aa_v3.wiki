@@ -93,7 +93,7 @@ Parts:
 
 # RF frontend PCB
 
-The prototype PCB design in Sprint Layout 6.0 format can be downloaded in the [Downloads](https://bitbucket.org/kuchura/eu1ky_aa_v3/downloads/) section, the assembly drawing is also there. There is also an edited version by YL2GL.
+The prototype PCB design in Sprint Layout 6.0 format can be downloaded in the [Downloads](https://github.com/EU1KY/eu1ky_aa_v3/wiki/Downloads/) section, the assembly drawing is also there. There is also an edited version by YL2GL.
 
 The PCB is double-sided. The other side (not shown in the file) is not etched and is used as ground plane. Some vias should be connected to it, but those vias that should not be grounded (e.g., unused pins of the shield connector) must be countersunk at the ground plane to prevent short circuits.
 
