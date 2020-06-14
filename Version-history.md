@@ -1,5 +1,12 @@
 The history is maintained since revision 247 only
 
+#2020-06-14 git revision (fd4fbcca):
+    * Open line Z0 measurement added
+
+    * Added open line phase length, in degrees, to measurement window
+    
+    * Multiple minor fixes
+
 #2018-04-11 hg revision 343 (42c3d2323f3b):
     * Added thick lines in panoramic window (can be turned on by hidden config parameter)
     
