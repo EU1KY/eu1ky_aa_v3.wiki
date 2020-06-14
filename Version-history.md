@@ -1,5 +1,3 @@
-The history is maintained since revision 247 only
-
 #2020-06-14 git revision (fd4fbcca):
 
     * Open line Z0 measurement added
@@ -21,12 +19,14 @@ The history is maintained since revision 247 only
     * Multiple minor fixes
     
 #2017-10-02 hg revision 317 (2556270f4e7c):
+
     * Multiple improvements proposed by OM0IM
 
 #2017-07-12 hg revision 311 (d6b592506989):
     * Changed "No Signal" error threshold during HW calibration on 3rd harmonic
 
 #2017-07-09 hg revision 305 (0bd5c50aa182):
+
     * Added time domain reflectometer (TDR)
     
     * Fixed LCD flickering issues
@@ -34,6 +34,7 @@ The history is maintained since revision 247 only
     * New common Smith Chart drawing code
 
 #2017-04-27 hg revision 286 (88a7e77d65e2):
+
     * Moved OSL tables to SRAM.
     
     * Added more crystal frequencies.
