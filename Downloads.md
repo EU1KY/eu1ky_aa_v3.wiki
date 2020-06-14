@@ -1,6 +1,6 @@
 # Prebuilt firmware binaries
-
-[Firmware_binary_rev_343.zip](https://github.com/EU1KY/eu1ky_aa_v3/files/3923952/Firmware_binary_rev_343.zip)
+[Firmware_binary_rev_2020-06-14.zip](https://github.com/EU1KY/eu1ky_aa_v3/files/4776116/Firmware_binary_rev_2020-06-14.zip)
+[(old) Firmware_binary_rev_343.zip](https://github.com/EU1KY/eu1ky_aa_v3/files/3923952/Firmware_binary_rev_343.zip)
 
 ## PCB
 
