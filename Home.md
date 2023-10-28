@@ -117,6 +117,8 @@ The project binaries can be built in Windows with [EmBitz IDE](http://www.embloc
 
 Built binary file can be downloaded to the board with STM32 ST-Link utility (available from ST Microelectronics site) with MiniUSB cable (it is not supplied with the board, find it yourself).
 
+Note that you will need a [GNU ARM embedded toolchain](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads), AArch32 bare-metal target (arm-none-eabi), version 12.3 or newer to build the code. Path to its bin subdirectory must be in the system PATH. Also, replace the toolchain in EmBitz IDE to the newer version.
+
 # Commissioning
 
 Having assembled the device and downloaded the firmware into it, you need to test it and prepare to operation.
